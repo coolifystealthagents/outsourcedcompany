@@ -1,4 +1,6 @@
-const aug19Paths=Object.entries(aug19Meta).map(([slug,value])=>`/${(value as {family:string}).family}/${slug}`);import aug19Meta from '../aug19-meta.json';import aug20ResearchMeta from '../aug20-research-meta.json';import { site, services, allBlogPosts, allResearchPosts } from '../data';
+import aug19Meta from '../aug19-meta.json';import aug20ResearchMeta from '../aug20-research-meta.json';import { site, services, allBlogPosts, allResearchPosts } from '../data';
+
+const aug19Paths=Object.entries(aug19Meta).map(([slug,value])=>`/${(value as {family:string}).family}/${slug}`);
 
 export function GET() {
   const base = `https://${String(site.domain).toLowerCase()}`;
