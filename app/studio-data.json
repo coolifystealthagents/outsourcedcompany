@@ -8,7 +8,7 @@
   "label": "Make the everyday work work",
   "intro": "Turn the tasks that keep circling back into a clear role for a dedicated professional. Practical support for growing businesses, built around your priorities and your way of working.",
   "serviceHeading": "Put the right support in the right place.",
-  "storyHeading": "Your business has a rhythm. Let\u2019s support it.",
+  "storyHeading": "Your business has a rhythm. Let’s support it.",
   "story": "The best place to begin is often the work your team already knows well but cannot consistently make time for. Give that responsibility an owner, a clear standard, and enough context to keep the next handoff moving.",
   "contact": "What would you like off your desk?",
   "close": "Good work deserves room to grow.",
@@ -102,7 +102,7 @@
       "slug": "executive-administration",
       "title": "Executive Administration",
       "description": "Create a controlled system for calendar, meeting, inbox, and follow-up administration.",
-      "intro": "Executive support fails when priorities remain implicit, invitations lack context, and an assistant has no safe rule for sensitive or conflicting requests.",
+      "intro": "A remote executive assistant helps keep the week legible across inbox, calendar, and the documents behind each decision. Define which calendar changes and routine messages the assistant can handle, then use a single task log for everything that needs follow-up.",
       "audience": "Executives losing time to scheduling and follow-up Leadership teams that need a consistent meeting record",
       "scope": [
         "Calendar request triage",
@@ -117,10 +117,9 @@
         "Escalation contacts"
       ],
       "outputs": [
-        "Current calendar and briefing notes",
-        "Draft responses",
-        "Action register",
-        "Open-decision summary"
+        "A calendar plan with meeting purpose, travel buffers, and open conflicts",
+        "A travel or event brief with options, approval status, and confirmation details",
+        "A weekly commitment log with request, owner, due date, dependency, and next check"
       ],
       "controls": [
         "Protected-calendar rules",
@@ -129,27 +128,26 @@
         "Confidentiality labels"
       ],
       "workflow": [
-        "Triage. Classify requests by urgency, relationship, and decision needed",
-        "Prepare. Collect agenda, links, attendees, and relevant background",
-        "Confirm. Check time zones, conflicts, and required approvals",
-        "Record. Maintain decisions, actions, owners, and due dates after meetings"
+        "Agree calendar protection rules, message permissions, and travel approval thresholds.",
+        "Review the inbox and calendar together. Move time-sensitive requests into the same tracker as executive commitments.",
+        "Bring conflicts and unsigned decisions to a named reviewer and record the next update."
       ],
       "boundaries": [
         "The executive retains relationship, policy, and commitment decisions",
         "Sensitive correspondence is drafted, not sent, unless permission is explicit"
       ],
       "scenarios": [
-        "Meeting week control. Prepare a single view of agendas, conflicts, and follow-ups. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Inbox recovery. Classify an accumulated inbox without deleting or committing on the executive\u2019s behalf. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A customer visit overlaps a leadership preparation block. The assistant checks room availability and travel time, prepares two options, and holds the reversible slot. The executive approves the move before anyone receives a calendar change.",
+        "A commitment made during an offsite has no due date. The assistant adds it to the weekly log, asks the meeting owner to confirm the deadline, and records which preparatory task depends on that answer."
       ],
       "faqs": [
         {
-          "question": "Does the assistant answer every email?",
-          "answer": "No. Send authority is limited by sender, topic, and approved templates."
+          "question": "Can the assistant book travel independently?",
+          "answer": "The assistant can research options, prepare the itinerary, and complete bookings within the authority you document. Exceptions and nonrefundable commitments go to your approved decision owner."
         },
         {
-          "question": "How is calendar access introduced?",
-          "answer": "Begin with view or delegated scheduling permissions and expand only after review."
+          "question": "What is recorded in the weekly task log?",
+          "answer": "Each row shows who requested the work, its deadline and dependency, who owns the next action, and which approvals are still open."
         }
       ],
       "related": [
@@ -159,13 +157,15 @@
       ],
       "image": "/studio-20261113/executive-administration.webp",
       "alt": "Professional businesswoman concentrating on writing notes at a work desk indoors.",
-      "position": "50% 40%"
+      "position": "50% 40%",
+      "serviceDescription": "Give calendars, inbox requests, travel details, and commitments one working record, with executive approvals called out clearly.",
+      "cta": "Discuss executive assistant support"
     },
     {
       "slug": "customer-experience-support",
       "title": "Customer Experience Support",
       "description": "Run first-line customer queues with approved answers, escalation rules, and reviewable ticket evidence.",
-      "intro": "Response speed does not protect customer experience when agents lack current knowledge, unclear refund authority, or a reliable route for risk and complaints.",
+      "intro": "Begin with the channels, coverage window, and case types your team can teach from existing examples. Add capacity in stages as your support lead checks that responses, case notes, and escalations meet the same policy rules across shifts.",
       "audience": "Companies with repeat email, chat, or ticket questions Teams needing reliable queue coverage without transferring policy authority",
       "scope": [
         "Ticket classification and first response",
@@ -180,10 +180,9 @@
         "Escalation thresholds"
       ],
       "outputs": [
-        "Updated tickets",
-        "Escalation records",
-        "Knowledge gaps list",
-        "Queue and quality summary"
+        "A queue inventory and coverage map by channel and case type",
+        "A shift handoff with pending replies, escalation owners, and customer update deadlines",
+        "A quality summary with sampled cases and correction notes"
       ],
       "controls": [
         "Identity-verification checklist",
@@ -192,27 +191,26 @@
         "Controlled knowledge-base versions"
       ],
       "workflow": [
-        "Verify. Confirm the customer and permitted account view before discussing details",
-        "Classify. Assign topic, urgency, and applicable policy",
-        "Respond. Use approved guidance and record actions in the ticket",
-        "Escalate. Route exceptions with the facts, attempted steps, and requested decision"
+        "Scope routine and exceptional cases, then agree the response, verification, and account-access rules.",
+        "Train on redacted examples and start with one channel or queue during agreed hours.",
+        "Review response quality and open cases before adding another channel, shift, or case type."
       ],
       "boundaries": [
         "Refunds, credits, legal threats, and policy exceptions follow the authority matrix",
         "Agents do not improvise security or contractual answers"
       ],
       "scenarios": [
-        "Growing email queue. Add categorized first-line coverage while managers retain exception decisions. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Order-status support. Provide approved status information and route fulfillment exceptions. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "During a seasonal order spike, the support lead creates a temporary queue for delivery-status checks. Agents send approved tracking updates and record repeat contacts. Cases with conflicting delivery evidence go to the order owner with the tracking history and customer update date.",
+        "When an inbox and chat conversation describe the same return, an agent links both histories and keeps one case open so two agents do not send contradictory answers."
       ],
       "faqs": [
         {
-          "question": "Which channels can be covered?",
-          "answer": "Any channel with suitable access controls, an approved answer source, and a clear escalation route."
+          "question": "Can coverage increase during a peak period?",
+          "answer": "Scope the added hours and case types ahead of the peak. Confirm staffing and escalation coverage along with the training and quality review needed for the new queue."
         },
         {
-          "question": "Who changes customer policy?",
-          "answer": "The authorized internal owner; support may flag gaps but does not create policy."
+          "question": "Who approves refunds outside policy?",
+          "answer": "Your policy owner decides. The agent can document the request, attach the relevant history, and keep the next customer update visible."
         }
       ],
       "related": [
@@ -222,13 +220,15 @@
       ],
       "image": "/studio-20261113/customer-experience-support.webp",
       "alt": "Three diverse customer support representatives wearing headsets and standing together.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Staff repeatable support queues with named shift handoffs, quality sampling, and clear escalation authority.",
+      "cta": "Discuss customer service outsourcing"
     },
     {
       "slug": "sales-administration",
       "title": "Sales Administration",
       "description": "Keep lead, meeting, proposal, and pipeline records complete without outsourcing sales judgment.",
-      "intro": "A pipeline becomes unreliable when source data, next actions, and ownership are missing or when administrative staff change deal stages without evidence.",
+      "intro": "Give incoming orders a single validation path from request to accepted record. The specialist checks customer, item, quantity, pricing source, and delivery information against instructions. Commercial exceptions stay visible before the order reaches fulfillment.",
       "audience": "Sales teams with inconsistent CRM hygiene Founders whose follow-up administration interrupts selling time",
       "scope": [
         "Lead record preparation and deduplication",
@@ -243,10 +243,9 @@
         "Territory and ownership matrix"
       ],
       "outputs": [
-        "Complete CRM records",
-        "Meeting packs",
-        "Draft proposals from approved inputs",
-        "Pipeline hygiene report"
+        "A checked order log with source and validation status",
+        "An exception register for missing delivery fields, price differences, and duplicate requests",
+        "A processing summary with defined cycle-time stages, errors found during review, and blocked work"
       ],
       "controls": [
         "Duplicate and required-field checks",
@@ -255,27 +254,26 @@
         "Access limited by territory where supported"
       ],
       "workflow": [
-        "Validate. Check required contact and source fields before assignment",
-        "Assign. Route by the written territory and ownership rules",
-        "Support. Schedule, prepare approved materials, and record communications",
-        "Reconcile. Flag stale or contradictory stages for salesperson review"
+        "Agree which fields, sources, and validation rules must pass before handoff.",
+        "Compare each new order with the approved quote and available account information.",
+        "Send exceptions to sales or fulfillment with source references. Record the approved correction and update the order status."
       ],
       "boundaries": [
         "Pricing, qualification, forecasting, and commitments remain with sales leaders",
         "No unsolicited outreach occurs outside approved lists and compliance guidance"
       ],
       "scenarios": [
-        "Post-event lead intake. Clean, source, and route an approved event list. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Weekly pipeline review. Prepare records that need owner decisions before the forecast meeting. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "The signed quote lists a case quantity, while the email request uses unit quantities. The specialist pauses entry, attaches both sources, and routes the conversion question to the sales owner. Fulfillment receives the verified quantity only after the owner confirms it.",
+        "An order sits in awaiting confirmation after the customer sends a revised address. The specialist checks the approved update path, records the change, and notifies the fulfillment owner."
       ],
       "faqs": [
         {
-          "question": "Can the role negotiate pricing?",
-          "answer": "No. It can prepare approved pricing inputs while authorized sellers make commercial decisions."
+          "question": "How do you report order processing time?",
+          "answer": "Agree when the clock begins and when validation ends. Give blocked orders their own status so review time and time waiting for missing information are visible separately."
         },
         {
-          "question": "Can it update deal stages?",
-          "answer": "Only from documented evidence and stage rules; uncertain records are flagged."
+          "question": "Can the processor approve a new selling price?",
+          "answer": "The processor validates against approved pricing or routes the difference to sales. Your sales owner decides whether to honor a change."
         }
       ],
       "related": [
@@ -285,7 +283,9 @@
       ],
       "image": "/studio-20261113/sales-administration.webp",
       "alt": "Professional woman multitasking with smartphone and notes at desk in office setting.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Enter and validate sales orders, route discrepancies, and report how long each order waits for the next decision.",
+      "cta": "Request a sample order processing log"
     },
     {
       "slug": "finance-operations-support",
@@ -329,7 +329,7 @@
       ],
       "scenarios": [
         "Invoice intake. Standardize receipt, naming, coding preparation, and approval routing. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Month-end preparation. Assemble missing support and exceptions for the accountant\u2019s review. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Month-end preparation. Assemble missing support and exceptions for the accountant’s review. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
       ],
       "faqs": [
         {
@@ -354,7 +354,7 @@
       "slug": "recruitment-coordination",
       "title": "Recruitment Coordination",
       "description": "Coordinate candidate records, interviews, and communications under a documented hiring process.",
-      "intro": "Candidate experience and record quality suffer when scheduling, consent, feedback, and disposition steps are inconsistent or when coordinators make hiring judgments.",
+      "intro": "Define which parts of the recruiting process are suitable for coordination. For a South Carolina hiring team, that might mean interview scheduling across departments, candidate communications from approved templates, and an orderly applicant tracking record. Your HR team defines policy and retains applicant evaluation and final decisions.",
       "audience": "Hiring teams with scheduling and candidate-record bottlenecks Recruiters who need consistent process administration",
       "scope": [
         "Candidate record setup",
@@ -369,10 +369,9 @@
         "Privacy and retention rules"
       ],
       "outputs": [
-        "Current candidate records",
-        "Interview schedules",
-        "Feedback completion queue",
-        "Process status report"
+        "A requisition and interview tracker with owners and due dates",
+        "An update log for candidate communication and scheduling exceptions",
+        "A weekly review of interview progress, unresolved work, and handoffs to internal HR"
       ],
       "controls": [
         "Role-based candidate access",
@@ -381,27 +380,26 @@
         "Structured feedback fields"
       ],
       "workflow": [
-        "Record. Create the candidate record from an approved application source",
-        "Coordinate. Arrange interviews and send approved preparation details",
-        "Follow up. Request structured interviewer feedback",
-        "Close. Apply the authorized disposition and retention procedure"
+        "Scope assigned roles, interview availability, applicant tracking access, and communications rules.",
+        "Schedule interviews, send approved confirmations, and keep status current as panels change.",
+        "Report delays and missing feedback to the recruiter. Define whether the quote covers a dedicated role or another agreed service scope."
       ],
       "boundaries": [
         "Hiring, rejection, compensation, accommodation, and eligibility decisions remain with qualified owners",
         "Coordinators do not infer protected characteristics or add unapproved screening criteria"
       ],
       "scenarios": [
-        "Interview surge. Coordinate panels and reminders while recruiters retain selection decisions. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "ATS cleanup. Resolve incomplete administrative fields against source evidence. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A hiring panel has a late conflict and one candidate is in a different time zone. The coordinator confirms the candidate’s availability, sends the recruiter two replacement slots, and updates the panel and calendar after the recruiter confirms the choice.",
+        "Feedback is missing before the panel debrief. The coordinator sends the approved reminder and updates the tracker. The hiring manager decides whether to reschedule or proceed."
       ],
       "faqs": [
         {
-          "question": "Can the coordinator screen candidates?",
-          "answer": "Only against objective, approved administrative criteria; hiring judgment remains with the recruiter or manager."
+          "question": "Can we delegate only interview administration?",
+          "answer": "Yes. Define calendar and communication responsibilities at intake and keep applicant review, compensation, and selection with your internal owners."
         },
         {
-          "question": "How is candidate data protected?",
-          "answer": "Use named accounts, limited exports, approved retention, and access only for the active process."
+          "question": "How should we assess recruitment coordination costs?",
+          "answer": "Use the work volume, coverage hours, tools, and scope to compare quotes. If you calculate cost per hire, define the shared and internal costs included before comparing periods."
         }
       ],
       "related": [
@@ -411,7 +409,9 @@
       ],
       "image": "/studio-20261113/recruitment-coordination.webp",
       "alt": "Two adults reviewing documents indoors, fostering teamwork.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Delegate interview logistics and recruiting administration while your HR team and hiring managers retain hiring decisions.",
+      "cta": "Discuss recruitment coordination scope"
     },
     {
       "slug": "marketing-operations",
@@ -543,7 +543,7 @@
       "slug": "project-coordination",
       "title": "Project Coordination",
       "description": "Keep plans, dependencies, actions, and status evidence current while accountable owners make delivery decisions.",
-      "intro": "A project board loses value when tasks have no owner, dates are changed without agreement, and status reports repeat claims that are not backed by deliverables.",
+      "intro": "A project coordinator can maintain a shared record of what is due, which work is blocked, and what the sponsor needs to decide. Agree which system carries the schedule and which teams contribute status evidence before the weekly reporting cadence starts.",
       "audience": "Teams whose project status is scattered across meetings and messages Managers needing administrative follow-through across functions",
       "scope": [
         "Plan and action-register maintenance",
@@ -558,10 +558,9 @@
         "Risk and escalation thresholds"
       ],
       "outputs": [
-        "Current project plan",
-        "Action and decision registers",
-        "Dependency and risk log",
-        "Evidence-linked status report"
+        "A task and dependency tracker with named owners and due dates",
+        "Meeting notes that record decisions, unresolved questions, and action deadlines",
+        "A weekly status report with schedule changes, blockers, and sponsor decisions"
       ],
       "controls": [
         "Named owner and due date",
@@ -570,27 +569,26 @@
         "Regular stale-item review"
       ],
       "workflow": [
-        "Plan. Break approved scope into owned, dated, verifiable work items",
-        "Follow. Request status and evidence before reporting completion",
-        "Surface. Record dependencies, changes, risks, and decisions needed",
-        "Report. Prepare a concise status view for accountable owners"
+        "Confirm milestones, tracker permissions, and the definition of complete with the project owner.",
+        "Gather source updates, reconcile open tasks against milestone dependencies, and prepare the meeting agenda.",
+        "Publish approved notes and send decisions to the sponsor, then update the schedule after approval."
       ],
       "boundaries": [
         "Scope, budget, staffing, and risk acceptance remain accountable-owner decisions",
         "Coordination does not replace technical or professional approval"
       ],
       "scenarios": [
-        "Cross-team launch. Maintain dependencies and decision requests across several owners. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Implementation recovery. Rebuild an actionable plan from open items and confirmed deliverables. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A supplier handoff moves a day and could affect a launch checklist. The coordinator traces the next dependency, identifies which task must wait, and puts the earliest two workable dates in the sponsor’s status note. The sponsor decides whether to move the milestone.",
+        "A verbal plan at a weekly meeting leaves two teams assuming the other owns testing. The coordinator sends the draft notes for confirmation and updates both the tracker and the next meeting agenda with the approved owner."
       ],
       "faqs": [
         {
-          "question": "Is this project management?",
-          "answer": "It provides coordination and record discipline; governance and delivery accountability remain with your project owner."
+          "question": "Can you work in our existing task tracker?",
+          "answer": "Yes, when your team provides approved access and agrees on statuses, due dates, and which fields can be edited."
         },
         {
-          "question": "Who can move a milestone?",
-          "answer": "Only the owner identified in the project change process."
+          "question": "Does the coordinator own project scope?",
+          "answer": "Your project owner approves scope, resourcing, and deadline changes. The coordinator keeps those decisions, their evidence, and their downstream effects visible."
         }
       ],
       "related": [
@@ -600,13 +598,15 @@
       ],
       "image": "/studio-20261113/project-coordination.webp",
       "alt": "Team of women working together in an office setting with charts and laptop.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Maintain project schedules, blockers, decision notes, and status updates for a sponsor who retains scope and deadline decisions.",
+      "cta": "Discuss project coordination support"
     },
     {
       "slug": "data-management",
       "title": "Data Management",
       "description": "Clean, enrich, and maintain operational records with source links and controlled change rules.",
-      "intro": "Data cleanup becomes unsafe when workers guess missing values, overwrite source evidence, or process broad exports without a defined purpose and retention rule.",
+      "intro": "Start with a representative file and a field dictionary. Decide how to capture irregular formats, preserve source references, and return records where evidence is incomplete. That gives both the entry specialist and reviewer the same basis for accepting a batch.",
       "audience": "Teams relying on incomplete CRM, catalog, or operations data Managers preparing a bounded migration or cleanup",
       "scope": [
         "Record standardization and deduplication",
@@ -621,10 +621,9 @@
         "Access, export, and retention policy"
       ],
       "outputs": [
-        "Cleaned approved dataset",
-        "Change and exception log",
-        "Validation summary",
-        "Updated field procedure"
+        "A compatible import file with validated formats and source references",
+        "An exception register for illegible, conflicting, or missing values",
+        "An audit sample with corrections and a summary of batch turnaround"
       ],
       "controls": [
         "Read-only source preservation",
@@ -633,27 +632,26 @@
         "Export and deletion restrictions"
       ],
       "workflow": [
-        "Profile. Measure missing, inconsistent, and duplicate fields before changes",
-        "Transform. Apply documented formatting and source rules",
-        "Validate. Compare samples and totals with the original source",
-        "Resolve. Send ambiguous matches and policy questions to the data owner"
+        "Agree field rules, access limits, and receipt and delivery formats for an initial pilot.",
+        "Capture records, validate structured fields and totals, and retain evidence for unresolved values.",
+        "Sample the completed batch against the source, correct findings, and send open exceptions to the data owner."
       ],
       "boundaries": [
         "Ambiguous identity, regulated classification, deletion, and policy decisions remain with the data owner",
         "No unapproved scraping or enrichment source is used"
       ],
       "scenarios": [
-        "CRM cleanup. Standardize contact and account records without merging uncertain identities. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "System migration. Prepare mapped records and reconcile counts before import approval. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A scanned form has a handwritten address that differs from the account system. The specialist flags the affected field and attaches the marked source page. The data owner decides which source takes precedence before the file is accepted.",
+        "A spreadsheet import rejects dates recorded under two conventions. The specialist applies the approved conversion to unambiguous values and returns ambiguous entries to the exception list."
       ],
       "faqs": [
         {
-          "question": "Will every missing field be filled?",
-          "answer": "No. Values need an approved source; unknown information remains identified as an exception."
+          "question": "Can the team process scanned paper records?",
+          "answer": "Yes, when legible scans can be shared through an approved system. Use the pilot to set rules for poor images, missing fields, and how exceptions are returned."
         },
         {
-          "question": "Can source records be deleted?",
-          "answer": "Not by default. Retention and deletion require the responsible owner\u2019s approval."
+          "question": "Which figures go in an accuracy report?",
+          "answer": "Show the sample size, fields checked, errors by category, and what was corrected. Agree how rates are calculated before comparing batches."
         }
       ],
       "related": [
@@ -663,7 +661,9 @@
       ],
       "image": "/studio-20261113/data-management.webp",
       "alt": "Focused business professionals collaborating in a modern office environment.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Turn documents, online forms, and offline records into validated datasets with visible exceptions and a reviewable quality trail.",
+      "cta": "Request a data entry pilot estimate"
     },
     {
       "slug": "vendor-administration",
@@ -732,7 +732,7 @@
       "slug": "quality-assurance-support",
       "title": "Quality Assurance Support",
       "description": "Run documented checks, record defects, and prepare trend evidence while process owners decide acceptance and corrective action.",
-      "intro": "Quality checks fail when reviewers use personal preference, samples are hidden, and the same defect is repeatedly corrected without finding its process cause.",
+      "intro": "Start with calls your team is authorized to review and a scorecard that separates policy requirements from coaching preferences. Calibrate on shared examples before evaluating trends or comparing results across shifts.",
       "audience": "Teams with repeat work that can be checked against explicit criteria Managers needing a consistent sample and defect record",
       "scope": [
         "Checklist-based review",
@@ -747,10 +747,9 @@
         "Escalation and rework rules"
       ],
       "outputs": [
-        "Completed review records",
-        "Defect and rework log",
-        "Trend summary",
-        "Open corrective-action list"
+        "An anonymized scorecard with rubric version, evidence timestamps, and reviewer notes",
+        "A trend report with sample size, scoring categories, and recurring findings",
+        "A coaching handoff that names the reviewing supervisor and suggested follow-up"
       ],
       "controls": [
         "Published checklist and sample rule",
@@ -759,27 +758,26 @@
         "Criteria version history"
       ],
       "workflow": [
-        "Select. Choose work using the approved sample or risk trigger",
-        "Check. Compare each item with explicit acceptance criteria",
-        "Record. Capture the defect, evidence, severity, and responsible owner",
-        "Follow. Track rework and recurring causes for process-owner review"
+        "Agree recordings access, retention rules, sample selection, and scoring criteria.",
+        "Score a calibration sample with your QA lead, then record timestamps and notes for reviewed items.",
+        "Send policy concerns to a named reviewer. Summarize repeat findings for supervisors and track clarification to the rubric."
       ],
       "boundaries": [
         "Process acceptance, disciplinary action, regulated sign-off, and risk tolerance remain with accountable owners",
         "Reviewers do not alter criteria to make results pass"
       ],
       "scenarios": [
-        "Customer reply sampling. Check a defined ticket sample for accuracy, policy, and escalation handling. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Record audit. Compare completed operational records with required fields and source evidence. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Reviewers score an identity verification step differently because the rubric does not say what counts as an acceptable fallback. The specialist links the timestamps and submits both interpretations to the QA lead. The lead decides the rule, then the sample is rescored against that version.",
+        "A monthly review shows repeated gaps in documenting callbacks. The summary uses sampled calls and exact evidence, while the supervisor owns any coaching or disciplinary decisions."
       ],
       "faqs": [
         {
-          "question": "Does QA review every item?",
-          "answer": "It can during a small launch; steady-state sampling should reflect volume, risk, and observed defects."
+          "question": "Who decides how calls are sampled and scored?",
+          "answer": "Your QA owner approves which calls can be accessed, how they are sampled, and how each scoring category is defined."
         },
         {
-          "question": "Who changes the checklist?",
-          "answer": "The accountable process owner approves criteria changes and effective dates."
+          "question": "Can the scorecard be anonymized?",
+          "answer": "Use approved sample identifiers and evidence timestamps, with a restricted source reference for reviewers who need to open the recording."
         }
       ],
       "related": [
@@ -789,7 +787,9 @@
       ],
       "image": "/studio-20261113/quality-assurance-support.webp",
       "alt": "A diverse team collaborates in an office meeting, reviewing documents together.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Review authorized call samples against your rubric and give supervisors evidence they can use for coaching.",
+      "cta": "Request a sample call quality scorecard"
     }
   ],
   "photos": {
