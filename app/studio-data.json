@@ -171,7 +171,8 @@
         "Ticket classification and first response",
         "Approved account and order updates",
         "Knowledge-base maintenance suggestions",
-        "Escalation and follow-up tracking"
+        "Escalation and follow-up tracking",
+        "Prepare a bounded peak-season coverage plan and track backlog and handoffs during the period."
       ],
       "inputs": [
         "Current policies and answer library",
@@ -201,7 +202,8 @@
       ],
       "scenarios": [
         "During a seasonal order spike, the support lead creates a temporary queue for delivery-status checks. Agents send approved tracking updates and record repeat contacts. Cases with conflicting delivery evidence go to the order owner with the tracking history and customer update date.",
-        "When an inbox and chat conversation describe the same return, an agent links both histories and keeps one case open so two agents do not send contradictory answers."
+        "When an inbox and chat conversation describe the same return, an agent links both histories and keeps one case open so two agents do not send contradictory answers.",
+        "Before peak starts, review the typical order edit and delivery questions and confirm who answers overflow. Track waiting and resolved cases separately, then hand normal coverage back to the team."
       ],
       "faqs": [
         {
@@ -211,6 +213,10 @@
         {
           "question": "Who approves refunds outside policy?",
           "answer": "Your policy owner decides. The agent can document the request, attach the relevant history, and keep the next customer update visible."
+        },
+        {
+          "question": "How do you plan peak coverage?",
+          "answer": "Agree date ranges, shifts, training samples, expected volume, and escalation owners. Confirm available staffing and commercial terms during scoping."
         }
       ],
       "related": [
@@ -234,7 +240,8 @@
         "Lead record preparation and deduplication",
         "Meeting scheduling and reminders",
         "Approved proposal assembly",
-        "Pipeline field and next-step checks"
+        "Pipeline field and next-step checks",
+        "Research approved prospects, record contact sources and coordinate authorized outreach follow-up."
       ],
       "inputs": [
         "CRM stage definitions",
@@ -264,7 +271,8 @@
       ],
       "scenarios": [
         "The signed quote lists a case quantity, while the email request uses unit quantities. The specialist pauses entry, attaches both sources, and routes the conversion question to the sales owner. Fulfillment receives the verified quantity only after the owner confirms it.",
-        "An order sits in awaiting confirmation after the customer sends a revised address. The specialist checks the approved update path, records the change, and notifies the fulfillment owner."
+        "An order sits in awaiting confirmation after the customer sends a revised address. The specialist checks the approved update path, records the change, and notifies the fulfillment owner.",
+        "Two representatives reach the same account through different lists. Merge activity under the approved CRM owner rule and record the contact’s stated channel preference."
       ],
       "faqs": [
         {
@@ -274,6 +282,10 @@
         {
           "question": "Can the processor approve a new selling price?",
           "answer": "The processor validates against approved pricing or routes the difference to sales. Your sales owner decides whether to honor a change."
+        },
+        {
+          "question": "Can lead generation work be delegated to an assistant?",
+          "answer": "Scope approved list sources, fit criteria, messages, and stop rules. Sales interprets qualification, approves commitments, and owns conversion reporting."
         }
       ],
       "related": [
@@ -297,7 +309,9 @@
         "Invoice and receipt collection",
         "Data entry from approved source records",
         "Aging follow-up preparation",
-        "Reconciliation exception documentation"
+        "Reconciliation exception documentation",
+        "Prepare AR invoice records, cash application evidence and approved reminders.",
+        "Organize payroll inputs, exception checks, register comparisons and period-end records."
       ],
       "inputs": [
         "Chart and coding guidance",
@@ -329,7 +343,9 @@
       ],
       "scenarios": [
         "Invoice intake. Standardize receipt, naming, coding preparation, and approval routing. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Month-end preparation. Assemble missing support and exceptions for the accountant’s review. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Month-end preparation. Assemble missing support and exceptions for the accountant’s review. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
+        "A customer reports a transfer covering several invoices. Link the remittance and prepare supported allocations before the finance owner reviews the unapplied amount.",
+        "A change to overtime hours arrives after cutoff. Record the requested correction, attach the approved source and route it to payroll for the final decision."
       ],
       "faqs": [
         {
@@ -339,6 +355,14 @@
         {
           "question": "Can the role release payments?",
           "answer": "No, unless a separately reviewed control design expressly authorizes it; the default is preparation only."
+        },
+        {
+          "question": "What can you prepare for accounts receivable?",
+          "answer": "Agree the invoice preparation rules, source records, contact permissions and owners. The service prepares aging and cash application evidence. Authorized staff handle settlement and collections."
+        },
+        {
+          "question": "Who approves the payroll run?",
+          "answer": "The designated payroll or finance owner approves pay, deductions, filing and release. Support staff gather authorized inputs and document review outcomes."
         }
       ],
       "related": [
@@ -360,7 +384,8 @@
         "Candidate record setup",
         "Interview scheduling and reminders",
         "Approved candidate communications",
-        "Feedback completion follow-up"
+        "Feedback completion follow-up",
+        "Organize role criteria, technical screening evidence and reviewer handoffs for an approved recruiting search."
       ],
       "inputs": [
         "Role scorecard and hiring stages",
@@ -390,7 +415,8 @@
       ],
       "scenarios": [
         "A hiring panel has a late conflict and one candidate is in a different time zone. The coordinator confirms the candidate’s availability, sends the recruiter two replacement slots, and updates the panel and calendar after the recruiter confirms the choice.",
-        "Feedback is missing before the panel debrief. The coordinator sends the approved reminder and updates the tracker. The hiring manager decides whether to reschedule or proceed."
+        "Feedback is missing before the panel debrief. The coordinator sends the approved reminder and updates the tracker. The hiring manager decides whether to reschedule or proceed.",
+        "An applicant’s sample shows experience in a related tool. Link the evidence and flag the difference for the technical reviewer rather than interpreting it as equivalent."
       ],
       "faqs": [
         {
@@ -400,6 +426,10 @@
         {
           "question": "How should we assess recruitment coordination costs?",
           "answer": "Use the work volume, coverage hours, tools, and scope to compare quotes. If you calculate cost per hire, define the shared and internal costs included before comparing periods."
+        },
+        {
+          "question": "How can you support recruitment for technical roles?",
+          "answer": "Use the approved role and location criteria, record application and screening evidence, and give specialists and hiring managers the decision. Confirm geography, sourcing channels and staffing availability when scoping."
         }
       ],
       "related": [
@@ -423,7 +453,8 @@
         "Editorial calendar administration",
         "Asset and brief coordination",
         "Approved page and campaign setup",
-        "Source-based reporting preparation"
+        "Source-based reporting preparation",
+        "Maintain an approved social calendar, draft posts and coordinate community escalation."
       ],
       "inputs": [
         "Brand and claim guidance",
@@ -455,7 +486,8 @@
       ],
       "scenarios": [
         "Content production queue. Move approved briefs through drafting, review, and publishing checkpoints. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Campaign reporting. Compile platform exports into a source-linked operating summary. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Campaign reporting. Compile platform exports into a source-linked operating summary. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
+        "A customer asks about a failed order in a public comment. Use your approved acknowledgment and route account details to the private support process. Record who takes the case."
       ],
       "faqs": [
         {
@@ -465,6 +497,10 @@
         {
           "question": "Who controls advertising spend?",
           "answer": "An authorized internal owner; support may prepare records but does not change budgets by default."
+        },
+        {
+          "question": "Can the team schedule social posts and moderate messages?",
+          "answer": "Use approved posts, channel access and response templates. Marketing approves publication and the support owner handles protected, policy or commercial questions."
         }
       ],
       "related": [
@@ -675,7 +711,9 @@
         "Vendor record and document maintenance",
         "Approved information requests",
         "Renewal and expiry tracking",
-        "Service issue follow-up"
+        "Service issue follow-up",
+        "Track purchasing requests, supplier onboarding evidence, purchase orders and approved spend reporting.",
+        "Maintain contract intake, renewal notices and obligation milestones against client-approved documents."
       ],
       "inputs": [
         "Approved vendor list",
@@ -707,7 +745,9 @@
       ],
       "scenarios": [
         "Renewal calendar. Build a dated view of notice periods, documents, and decision owners. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Vendor file repair. Request and organize missing administrative records without approving the vendor. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Vendor file repair. Request and organize missing administrative records without approving the vendor. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
+        "A supplier changes lead time after quoting. Save both dates and flag downstream delivery impact for the procurement owner before changing the order.",
+        "A renewal date changed in a signed amendment. Keep the original version linked, request owner confirmation of the new date and update the notice calendar after approval."
       ],
       "faqs": [
         {
@@ -717,6 +757,14 @@
         {
           "question": "How are bank-detail changes handled?",
           "answer": "Through your independent verification control, never from an email request alone."
+        },
+        {
+          "question": "Who approves a new vendor or purchase order?",
+          "answer": "Your procurement owner approves supplier decisions and commitments. The team prepares source-backed requests, confirmation and spend records."
+        },
+        {
+          "question": "Can the team interpret a renewal clause?",
+          "answer": "The contract owner or legal reviewer interprets terms. The support role records confirmed dates and follows the approved document and reminder process."
         }
       ],
       "related": [
@@ -790,6 +838,186 @@
       "position": "50% 45%",
       "serviceDescription": "Review authorized call samples against your rubric and give supervisors evidence they can use for coaching.",
       "cta": "Request a sample call quality scorecard"
+    },
+    {
+      "slug": "sop-writing-service",
+      "title": "SOP Writing and Process Documentation",
+      "description": "Turn a recurring workflow into a readable procedure with agreed owners, decision points, and a way to update it.",
+      "serviceDescription": "Turn a recurring workflow into a readable procedure with agreed owners, decision points, and a way to update it.",
+      "intro": "A process often crosses several systems and has exceptions that are absent from the old checklist. Interview the people who do the work, compare examples with instructions, and document exactly where the reviewer makes a decision.",
+      "audience": "Operations teams that need one approved version for training, handoffs and recurring review.",
+      "scope": [
+        "Observe and map the existing workflow using approved examples.",
+        "Draft steps, handoffs and decisions in the team’s format.",
+        "Review draft procedures with staff and record version, owner and review date."
+      ],
+      "inputs": [
+        "Source procedures, sample records and current tools",
+        "Process owner and subject-matter reviewers",
+        "Preferred format, accessibility requirements and approval criteria"
+      ],
+      "outputs": [
+        "Versioned procedure with input, output and accountable roles",
+        "Decision and exception map",
+        "Reviewer comments, change log and approval record"
+      ],
+      "workflow": [
+        "Observe one normal case and at least one exception.",
+        "Draft a procedure and test it against a real or redacted example.",
+        "Send conflicts to the process owner and store the approved version with its review date."
+      ],
+      "controls": [
+        "Use verb-first steps with a clear completion state.",
+        "Link to the authoritative system without copying protected records.",
+        "Recheck ownership and permissions whenever the process changes."
+      ],
+      "boundaries": [
+        "Process owners approve instructions and policy.",
+        "Qualified reviewers make legal, financial, compliance and other professional decisions."
+      ],
+      "scenarios": [
+        "Different locations close supplier requests under different rules. Keep both examples visible until the process owner decides which steps are standard and which remain location-specific.",
+        "During training a new hire cannot find the exception queue. Add the verified queue link and explain the next-owner field before sending the draft for review."
+      ],
+      "faqs": [
+        {
+          "question": "How do you keep the SOP current?",
+          "answer": "Set a review owner and cadence when the procedure is approved. Log proposed edits, effective dates and any open cases that need the new workflow."
+        },
+        {
+          "question": "Can you document a task while the process is changing?",
+          "answer": "Yes. Label observed steps and open questions and let the owner approve what is ready for published use."
+        }
+      ],
+      "related": [
+        "back-office-operations",
+        "project-coordination",
+        "quality-assurance-support"
+      ],
+      "cta": "Discuss a procedure to document",
+      "alt": "A process owner drawing a workflow on a planning board",
+      "image": "/studio-20261113/sop-writing-service.webp",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "logistics-bpo-services",
+      "title": "Logistics Back-Office and Exception Support",
+      "description": "Connect freight paperwork, shipment status and exceptions with named warehouse, carrier and finance owners.",
+      "serviceDescription": "Connect freight paperwork, shipment status and exceptions with named warehouse, carrier and finance owners.",
+      "intro": "A tracking status can lag behind a delivery, while a freight invoice may use a different reference from the carrier record. Link leg, shipment and order identifiers so customer teams and finance can rely on the same source.",
+      "audience": "Shipping operations teams with regular shipment inquiries, transport documents and escalation rules.",
+      "scope": [
+        "Check freight bills and supporting documents against the shipment record.",
+        "Track approved milestones and prepare customer updates from verified status.",
+        "Log missed pickups, shortages and delivery exceptions with accountable owners."
+      ],
+      "inputs": [
+        "Carrier and shipment feeds, freight invoices and reference rules",
+        "Approved customer updates and local coverage expectations",
+        "Escalation and authority map for dispatch, warehouse and finance"
+      ],
+      "outputs": [
+        "Shipment and document worklist with source ties",
+        "Exception register with impact, priority and owner",
+        "Billed amount differences and customer update status for review"
+      ],
+      "workflow": [
+        "Reconcile the shipment and document identifiers at intake.",
+        "Track carrier and warehouse events and report an exception when status conflicts.",
+        "Send the issue to the responsible owner and record approved customer and finance actions."
+      ],
+      "controls": [
+        "Verify tracking and dates before sending updates.",
+        "Keep estimate, confirmed event and exception state distinct.",
+        "Link every freight charge under review to cited evidence."
+      ],
+      "boundaries": [
+        "Carriers and authorized dispatch owners make routing decisions.",
+        "Your client reviewer approves customer commitments and payment."
+      ],
+      "scenarios": [
+        "A customer asks why tracking shows delivered, while the warehouse has no signed proof of delivery. Record both sources and give the carrier owner the expected follow-up date without promising a replacement.",
+        "A freight bill includes a surcharge with no supporting movement record. Leave the item pending and route the rate and shipment evidence to the finance owner."
+      ],
+      "faqs": [
+        {
+          "question": "How do you report shipment exceptions?",
+          "answer": "Capture the movement, source event, business impact, customer update status and named receiving owner with the next check date."
+        },
+        {
+          "question": "Can you prepare updates for customers?",
+          "answer": "Yes, using the approved templates and verified tracking sources. Timelines and remedies beyond the policy remain with authorized owners."
+        }
+      ],
+      "related": [
+        "back-office-operations",
+        "customer-experience-support",
+        "finance-operations-support"
+      ],
+      "cta": "Plan your logistics handoff",
+      "alt": "Administrative specialist sorting paperwork beside a logistics work surface",
+      "image": "/studio-20261113/logistics-bpo-services.webp",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "subscription-management-outsourcing",
+      "title": "Publisher Subscription Operations",
+      "description": "Maintain publisher subscription records, renewal and billing queues, and approved updates for readers and fulfillment partners.",
+      "serviceDescription": "Maintain publisher subscription records, renewal and billing queues, and approved updates for readers and fulfillment partners.",
+      "intro": "Billing, issue fulfillment and CRM systems may show different dates. Link the subscriber, product, access term and fulfillment state before sending an update or assigning a correction.",
+      "audience": "Publishers and subscription teams with recurring renewal volumes, defined access types, and named billing and fulfillment owners.",
+      "scope": [
+        "Maintain approved subscription and renewal records.",
+        "Track standard access, delivery or payment questions under documented rules.",
+        "Prepare missed-issue and billing exceptions for the responsible team."
+      ],
+      "inputs": [
+        "Subscription policy, product and term definitions",
+        "Billing and fulfillment records with authorized access",
+        "Renewal, cancellation and escalation rules"
+      ],
+      "outputs": [
+        "Renewal calendar and status by account or publication",
+        "Billing and fulfillment exception log",
+        "Subscriber follow-up and owner decision record"
+      ],
+      "workflow": [
+        "Confirm the subscriber, term and product from the approved records.",
+        "Capture the request or renewal status and check linked billing and fulfillment milestones.",
+        "Route exceptions to billing or fulfillment and update the record when the owner responds."
+      ],
+      "controls": [
+        "Check account identifiers and the active product before changes.",
+        "Separate customer request, approved decision and executed result.",
+        "Review expiration and delivery exceptions on an agreed cadence."
+      ],
+      "boundaries": [
+        "The publisher owns subscription terms, cancellations and promotions.",
+        "Authorized billing owners approve refunds, credits and financial adjustments."
+      ],
+      "scenarios": [
+        "A subscriber renews, but their print delivery still shows a prior address. Confirm the renewal and put the address question through approved verification and fulfillment review.",
+        "A payment retries after a renewal is marked closed. Link the payment event and account status and give billing the evidence before changing the record."
+      ],
+      "faqs": [
+        {
+          "question": "Can the team support print and digital subscriptions?",
+          "answer": "Yes, scope each product type with its own term, access or delivery evidence, and escalation owner."
+        },
+        {
+          "question": "Who can adjust a subscription charge?",
+          "answer": "The billing owner sets the rules and authorizes adjustments. The support team records the issue and gathers the relevant evidence."
+        }
+      ],
+      "related": [
+        "customer-experience-support",
+        "finance-operations-support",
+        "ecommerce-administration"
+      ],
+      "cta": "Discuss your subscription operations",
+      "alt": "Colleagues reviewing open subscription records together at a desk",
+      "image": "/studio-20261113/subscription-management-outsourcing.webp",
+      "position": "50% 50%"
     }
   ],
   "photos": {
