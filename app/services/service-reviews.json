@@ -1,0 +1,92 @@
+{
+  "back-office-operations": {
+    "heading": "Make a handoff visible when a task changes teams",
+    "example": "A recurring request moves from a general queue to a specialist. Link the original request, record the transfer time and required decision, and keep the originating queue aware of whether the specialist accepted it.",
+    "question": "How are returned tasks managed?",
+    "answer": "Record the reason for return and the information still needed, then assign a single next owner for the work."
+  },
+  "customer-experience-support": {
+    "heading": "Show how a revised policy affects open cases",
+    "example": "A support policy changes during a busy week. Identify cases opened before and after the effective time, attach the approved guidance, and ask the support lead to resolve cases that straddle the change.",
+    "question": "Who can approve a policy exception?",
+    "answer": "The designated client representative approves exceptions. Support assembles current case history and the relevant approved policy."
+  },
+  "data-management": {
+    "heading": "Stage a field change before it affects downstream extracts",
+    "example": "A source owner revises a category used by several exports. Test the new value on sample rows, list affected reports, and ask the data owner to approve when the revised category becomes active.",
+    "question": "What records should an export carry?",
+    "answer": "Include the data cutoff, field definitions where relevant, source version, and unresolved exceptions affecting the result."
+  },
+  "ecommerce-administration": {
+    "heading": "Return a staged product update for permission review",
+    "example": "A supplier provides updated product copy and new images. Stage the approved fields, identify the assets that still lack usage confirmation, and send a listing preview with affected channels to the store owner.",
+    "question": "Who approves catalog publication?",
+    "answer": "The store’s authorized owner approves publication, pricing, and other commercial changes after reviewing the preview."
+  },
+  "executive-administration": {
+    "heading": "Make a late approval request easy to scan",
+    "example": "Two internal requests arrive just before leadership’s review cutoff. Show the requested decision, source version, and latest useful response time for each. Give the executive a single place to record outcomes.",
+    "question": "What should be included after a decision is made?",
+    "answer": "Record the decision, next owner, time, distribution scope, and any action or unanswered question."
+  },
+  "finance-operations-support": {
+    "heading": "Keep a reconciliation request open after a source amendment",
+    "example": "A finance owner receives an amended supplier statement after a reconciliation was prepared. Link the original and revised figures, flag affected items, and route the difference for review before updating the sign-off record.",
+    "question": "Who approves changes to an accounting entry?",
+    "answer": "The authorized finance owner approves the entry. Support can collate the source material and document the discrepancy."
+  },
+  "logistics-bpo-services": {
+    "heading": "Confirm the next action after a failed delivery attempt",
+    "example": "A carrier records a failed attempt without confirming when it will retry. Capture the carrier reference and evidence, record the pending action, and route any customer promise to the owner authorized to communicate it.",
+    "question": "Can support change a carrier booking?",
+    "answer": "Use the documented carrier and client rules. Route commercial or schedule exceptions to the designated logistics owner."
+  },
+  "marketing-operations": {
+    "heading": "Prevent a scheduled post from using outdated offer details",
+    "example": "A campaign’s eligibility changes after posts are scheduled. Identify the source-approved offer version, flag scheduled placements still using old language, and deliver a corrected preview for owner approval.",
+    "question": "What belongs in the publication check?",
+    "answer": "Check the approved message, destinations, schedule, audience, and asset rights for each channel."
+  },
+  "project-coordination": {
+    "heading": "Show two teams how a scope change affects delivery",
+    "example": "A project owner requests a revision after design and operations review have started. Log the proposal and show which brief, tasks, and dates it affects. Keep the delivery assumptions as proposed until the owner decides.",
+    "question": "When is a proposed change reflected in the project baseline?",
+    "answer": "After approval under the project’s review process. Maintain the decision and effective date with the changed work."
+  },
+  "quality-assurance-support": {
+    "heading": "Turn a recurring defect into a reproducible review item",
+    "example": "Three rejected outputs share a missing required field. Gather examples and the instruction version, record the queue where the issue occurs, and give the quality owner evidence for deciding whether the workflow or training needs a change.",
+    "question": "How is a corrective action checked?",
+    "answer": "Use an agreed sample after the change and retain its review date, rule, and outcome for the process owner."
+  },
+  "recruitment-coordination": {
+    "heading": "Keep an interview panel update visible to all authorized participants",
+    "example": "A recruiter replaces a panel member after invitations are sent. Update the panel invitation and supporting review materials under the approved access rules, and make sure the candidate keeps a single current invitation.",
+    "question": "Who decides whether an applicant advances?",
+    "answer": "The hiring owner makes selection decisions. Coordination supports scheduling and approved communication."
+  },
+  "sales-administration": {
+    "heading": "Retain the quote reference when a deal changes ownership",
+    "example": "A deal is reassigned while a quote is awaiting review. Link the quote version to the opportunity, record the handoff, and tell the new owner which commercial terms are pending approval.",
+    "question": "Can sales administration approve revised pricing?",
+    "answer": "Only the authorized commercial reviewer approves pricing. Support keeps the quote trail and status current."
+  },
+  "sop-writing-service": {
+    "heading": "Write the exception alongside the ordinary procedure",
+    "example": "A recorded workflow shows routine orders but skips an approval path for uncommon freight charges. Ask the owner to confirm that path and document the trigger, approved evidence, and expected status before the draft is signed off.",
+    "question": "What makes an SOP ready to publish?",
+    "answer": "The process owner verifies the instructions against a typical case and an exception and approves the current version."
+  },
+  "subscription-management-outsourcing": {
+    "heading": "Track a cancellation request through the approved window",
+    "example": "A subscriber asks to stop service after a billing cutoff. Record the request time and applicable account dates, then send the case for review before communicating an effective date or adjustment.",
+    "question": "Who decides on credits or changes to cancellation dates?",
+    "answer": "Use approved procedures and route any exception to the account or billing owner with the subscription history."
+  },
+  "vendor-administration": {
+    "heading": "Confirm which version of a vendor record is current",
+    "example": "A vendor submits a new insurance document while its prior version remains in the shared folder. Attach the effective dates and review status to each, then have the authorized owner confirm which document can be treated as current.",
+    "question": "What goes into a renewal handoff?",
+    "answer": "Provide the vendor reference, applicable notice or expiry date, required document or response, and accountable owner."
+  }
+}
