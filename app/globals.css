@@ -241,3 +241,7 @@ html, body { overflow-x: clip; }
   .article-toc-disclosure > summary { display: none; }
   .article-toc-disclosure nav { margin-top: 0; }
 }
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root:has(link[rel="canonical"][href*="/blog/"]) body main > article.container.guide-article > div.article-layout > div.article-reading > section.article-banner-stack > aside.article-rotating-banner > div > p.eyebrow{color:#c89888!important}
