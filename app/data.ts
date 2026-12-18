@@ -30,6 +30,14 @@ export const services = [
 ] as const;
 export const blogPosts = [
   {
+    "slug": "top-outsourced-business-support-service-providers",
+    "title": "Top 50 Outsourced Business Support Service Providers",
+    "excerpt": "Compare 50 providers for outsourced business support service providers, with service scope, buyer fit, and a checklist for choosing the right support.",
+    "minutes": 19,
+    "published": "2026-12-18",
+    "image": "/2026-12-18/company-blog/top-outsourced-business-support-service-providers.png"
+  },
+  {
     "slug": "call-center-outsourcing-philippines",
     "title": "Call center outsourcing Philippines: a launch guide",
     "excerpt": "Scope the customer queue, set quality checks, protect access, and plan a steady first month with Filipino support staff.",
