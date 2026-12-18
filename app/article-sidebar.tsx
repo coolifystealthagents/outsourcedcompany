@@ -6,18 +6,13 @@ export type TocItem = { id: string; label: string };
 
 export function ArticleSidebar({ items, family, updated, related }: { items: TocItem[]; family: string; updated?: string; related?: { href: string; label: string }[] }) {
   const [active, setActive] = useState(items[0]?.id ?? '');
-  const [tocOpen, setTocOpen] = useState(false);
+  const [tocOpen, setTocOpen] = useState(true);
   const tocRef = useRef<HTMLDetailsElement>(null);
   useEffect(() => {
-    const query = window.matchMedia('(max-width: 940px)');
-    const sync = () => {
-      const node = tocRef.current;
-      if (node) node.open = !query.matches;
-      setTocOpen(Boolean(node?.open) && query.matches);
-    };
-    sync();
-    query.addEventListener('change', sync);
-    return () => query.removeEventListener('change', sync);
+    const node = tocRef.current;
+    if (!node) return;
+    node.open = true;
+    setTocOpen(true);
   }, []);
   useEffect(() => {
     const headings = items.map(item => document.getElementById(item.id)).filter((node): node is HTMLElement => Boolean(node));
