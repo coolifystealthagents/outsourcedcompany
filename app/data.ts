@@ -30,6 +30,14 @@ export const services = [
 ] as const;
 export const blogPosts = [
   {
+    "slug": "business-process-outsourcing-bpo",
+    "title": "Business Process Outsourcing BPO",
+    "excerpt": "Business process outsourcing (BPO) means paying an outside company to do some of that work for you. The outside company has its own team, tools, and managers. You set the goal and check the result.",
+    "minutes": 14,
+    "published": "2026-12-29",
+    "image": "/2026-12-29/company-blog/business-process-outsourcing-bpo.png"
+  },
+  {
     "slug": "top-outsourced-business-support-service-providers",
     "title": "Top 50 Outsourced Business Support Service Providers",
     "excerpt": "Compare 50 providers for outsourced business support service providers, with service scope, buyer fit, and a checklist for choosing the right support.",
